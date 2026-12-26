@@ -1,0 +1,15 @@
+{
+  "name": "computer-fundamentals",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Computer Fundamentals — a local, static, interactive course on how computers actually work, from the ground up.",
+  "scripts": {
+    "start": "bash serve.sh",
+    "validate": "node tests/validate-data.mjs",
+    "contrast": "node tests/contrast.mjs",
+    "smoke": "python3 tests/smoke.py",
+    "shots": "python3 tests/smoke.py --shots",
+    "test": "node tests/validate-data.mjs && node tests/contrast.mjs && python3 tests/smoke.py"
+  }
+}
